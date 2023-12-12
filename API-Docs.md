@@ -191,29 +191,53 @@
     }
   }
   ```
+### View Products (Explore Page)
+#### The user is able to view all products displayed on the "Explore" page.
+- Require Authentication: False
+- Request:
+  - Method: `GET`
+  - URL: /explore/products
+  - Headers:
+    - Content-Type: application/json
+  - Body: None
 
+- Successful Response: All products.
+  -  Status Code: `200`
+  -  Headers:
+    - Content-Type: application/json
+  - Body:
+  ```
+  {
+    Products: {
+      id: 1,
+      brand_name: "CeraVe",
+      product_name: "Eye Repair Cream",
+      product_type: "Eye Cream",
+      description: "CeraVe Eye Repair Cream is ophthalmologist-tested and features a non-greasy, fast-absorbing, fragrance-free formula that works to minimize the appearance of dark circles and eye puffiness.",
+      key_ingredients: "Ceramides, Hyaluronic Acid, Niacinamide",
+      skin_concern: "Dryness, Aging",
+      product_link: "https://www.cerave.com/skincare/moisturizers/eye-repair-cream",
+      notes: "Not too sure if I would buy this again, but i'm liking it so far!"
+      user_id: 2
+    }
+  }
+
+
+
+
+
+
+
+### View Product Details
+### Add A Product
+### Update A Product
+### Delete A Product
 ### View Collections
 ### View Collection Details
 ### Add A Collection
 ### Update A Collection
 ### Delete A Collection
-### View Product Details
-### Add A Product
-### Update A Product
-### Delete A Product
 ### Create A Favorite
 ### Remove A Favorite
 
 
-
-## USER STORIES
-### FEATURE: Sign Up
-### FEATURE: Log In
-### FEATURE: Log Out
-### FEATURE: Navigation Bar
-### FEATURE: Landing Page
-### FEATURE: Explore
-### FEATURE: My Collections
-### FEATURE: My Discoveries
-### FEATURE: Change Theme
-### FEATURE: Profile Settings
