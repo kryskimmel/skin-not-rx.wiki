@@ -8,33 +8,18 @@
   </thead>
     <tbody>
     <tr>
-      <th scope="row">Homepage</th>
+      <th scope="row">Splash page</th>
       <td>/</td>
       <td></td>
     </tr>
     <tr>
-      <th scope="row">Product Detail</th>
-      <td>/products/:productId</td>
-      <td></td>
-    </tr>
-    <tr>
-      <th scope="row">Favorites</th>
-      <td>/favorites</td>
+      <th scope="row">User products</th>
+      <td>/users/current/products</td>
       <td align="center">x</td>
     </tr>
     <tr>
-      <th scope="row">Shop Manager</th>
-      <td>/shop-manager</td>
-      <td align="center">x</td>
-    </tr>
-    <tr>
-      <th scope="row">Cart</th>
-      <td>/cart</td>
-      <td align="center">x</td>
-    </tr>
-    <tr>
-      <th scope="row">Orders</th>
-      <td>/previous-orders</td>
+      <th scope="row">User collections</th>
+      <td>/users/current/collections</td>
       <td align="center">x</td>
     </tr>
   </tbody>
