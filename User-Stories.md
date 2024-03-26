@@ -120,3 +120,18 @@ As an unregistered and unauthorized user, I want to be able to create an account
 - I should immediately see all of the collections I have created on the collections page. I should be able to see each collection's tile containing the images of the first four products in the collection as well as the collection's name. 
 - If I click on a collection tile, I should see a modal appear displaying the collection's name, number of products within that collection, and tiles of each product within the selected collection. Each product tile within the selected collection modal should have a "View" button that when clicked, opens up a modal with details of that product.
 - Below the "Collections" heading, I should see the number of collections that I have created as well as a "Create A Collection" button and a search icon button.
+
+
+<br>
+
+
+## Feature: Create A Collection
+- As a logged in user, I would like to be able to create a collection by adding products I have added to it by clicking on the "Create A Collection" button located on the collections page:
+
+### When I'm on the Create A Collection modal:
+- I should be able to see an input field that would allow me to name my collection, as well as search bar to find products to add to my collection.
+- As I am creating my collection, I should see the "Create Collection" button enabled once all pertinent fields are filled out.
+- If I click on the "Create Collection" button and do not see any validation error messages, the modal should close and I should see my collection created and added to the collections page.
+
+### When I enter invalid data on the create a collection form:
+- When I enter invalid data on the create a collection form, I would like the website to inform me of the validations I failed to pass and have the ability to fill out the fields again with valid information. The modal should also not close until all validation errors have been resolved or if I decide to exit out of the form.
