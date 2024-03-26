@@ -106,3 +106,17 @@ As an unregistered and unauthorized user, I want to be able to create an account
 - If I click on the "Yes" button, the modal should close and the product should no longer be on the products page as it had been deleted from the database.
 - If I click on the "No" button, the modal should close and I should still be on the page I was on before opening the delete a product modal.
 
+
+<br>
+
+
+## Feature: View User Collections
+- As a logged in user, I would like to access the collections page (`/users/current/collections` route) by clicking on the *collections* navigation item. When I am on the collections page:
+
+### If I do not have any collections added:
+- I should immediately see the text "You have not added any collections!" on the collections page.
+- Below the "Collections" heading, I should see the text "0 items" as well as a "Create A Collection" button and a search icon button.
+### If I have added collections: 
+- I should immediately see all of the collections I have created on the collections page. I should be able to see each collection's tile containing the images of the first four products in the collection as well as the collection's name. 
+- If I click on a collection tile, I should see a modal appear displaying the collection's name, number of products within that collection, and tiles of each product within the selected collection. Each product tile within the selected collection modal should have a "View" button that when clicked, opens up a modal with details of that product.
+- Below the "Collections" heading, I should see the number of collections that I have created as well as a "Create A Collection" button and a search icon button.
