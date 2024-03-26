@@ -1,53 +1,93 @@
 # Users
 ## Feature: Sign Up
-As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+As an unregistered and unauthorized user, I want to be able to create an account via a signup form. I would like to see a signup modal with form after clicking the *create one* link located on the login modal.
 
-### When I'm on the /signup page:
-- I would like to be able to enter my first name, last name, email, username, preferred password, profile image URL, and skin type on a clearly laid out form.
-- I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality
+### When I'm on the signup modal:
+- I would like to be able to enter my first name, last name, email, username, preferred password, and skin type on a clearly laid out form. I would also like to be able to upload an image from my computer to serve as my account profile image.
+- I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality.
 ### When I enter invalid data on the sign-up form:
-- I would like the website to inform me of the validations that I failed to pass, while also resetting the form fields that I had validation errors on so that I can try filling out the fields again with valid information. Example: Password is too short or username already taken.
+- I would like the website to inform me of the validations that I failed to pass and have the ability to fill out the fields again with valid information. Example: *Password must be at least 8 characters long* or *Username is already in use*.
 
 
 <br>
 
 
 ## Feature: Log In
-- As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+- As a registered and unauthorized user, I want to be able to log in to the website via a login form. I would like to see a login modal with form after clicking the *Enter* button located on the splash page.
 
-### When I'm on the /login page:
-- I would like to be able to enter my email or username and password on a clearly laid out form.
-- I would like the website to log me in upon successful completion of the log-in form so that I can seamlessly access the site's functionality
-- When I enter invalid data on the log-in form, I would like the website to inform me of the validations I failed to pass and clear all fields allowing me to submit valid data to log in to my account.
+### When I'm on the login modal:
+- I would like to be able to enter my email and password on a clearly laid out form.
+- I would like the website to log me in upon successful completion of the login form so that I can seamlessly access the site's functionality.
+- When I enter invalid data on the login form, I would like the website to inform me of the validations I failed to pass and have the ability to fill out the fields again with valid information.
 
 
 <br>
 
 
 ## Feature: Demo User
-- As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a demo user without signing up or logging in.
-
-### When I'm on either the /signup or /login pages:
-- I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
+- As an unregistered and unauthorized user, I would like an easy to find and clear button on the login modal to allow me to enter the website as a demo user without needing to sign up for an account or log in.
+- After logging in to the website by clicking the demo user button, I should be able to test all features and functionality of the website.
 
 
 <br>
 
 
 ## Feature: Log Out
-- As a logged in user, I want to see a "Sign out" option within the User menu so that I am immediately logged out of my account when I click it.
+- As a logged in user, I want to see a "Log out" button within the navigation menu so that I am immediately logged out of my account when I click it.
 
 ### While on any page of the site:
-- I can log out of my account and be redirected to the /home route so that I can easily log out to keep my information secure.
-Products
+- I can log out of my account and be redirected to the splash page (`/` route).
 
 
 <br>
 
 
-## Feature: View Products and Collections (_Explore_ Page)
-- As a site visitor or logged in user:
-  - I should be able to see two headings: _Products_ and _Collections_. Under each heading, a grid layout should display either all the products or collections currently existing in the site's database." 
-  - I should be able to see the preview image and name of each product tile and a 2x2 cover photo of existing products belonging to a collection on each collection tile.
-  - A tooltip that activates when hovering over a product or collection tile that displays the product or collection name should be visible.
+## Feature: Navigation
+- As a logged in user, I want to see a "hamburger menu" button near the top-left corner of the screen, which when clicked, will expand to display a list of navigation items.
+- When the hamburger menu button is expanded, I should be able to see my profile image as well as links to navigate to the products, collections, and favorites pages. A Log out button should also be immediately visible.
+- If I click anywhere on the page outside of the navigation menu, I should see the navigation menu collapse back into a simple hamburger menu button.
 
+
+<br>
+
+
+## Feature: View User Products
+- As a logged in user, I would like to access the products page (`/users/current/products` route) by clicking on the *products* navigation item. When I am on the products page:
+
+### If I do not have any products added:
+- I should immediately see the text "You have not added any products!" on the products page.
+- Below the "Products" heading, I should see the text "0 items" as well as a "Create A Product" button and a search icon button.
+### If I have added products: 
+- I should immediately see all of the products I have created on the products page. I should be able to see each product's preview image, brand name, and product name. If I click on a product tile, I should see a modal appear detailing all of the information that was provided of the product upon product creation.
+- Below the "Products" heading, I should see the number of products that I have created as well as a "Create A Product" button and a search icon button.
+
+
+<br>
+
+
+## Feature: Create A Product
+- As a logged in user, I would like to be able to add a product to my account by clicking on the "Create A Product" button located on the products page:
+
+### When I'm on the Create A Product modal:
+- I would like to be able to enter information of the product I would like to track in my account. I should be able to see input fields to provide product information regarding its brand name, name, type, description, key ingredients, website link, and preview image.
+- As I am entering data into the create a product form, I should see the "Create" button enabled once all pertinent fields are filled out and notice that supplying information on the product's key ingredients and website link are optional.
+- If I click on the "Create" button and do not see any validation error messages, I should see my product created and added to the products page.
+
+### When I enter invalid data on the create a product form:
+- When I enter invalid data on the create a product form, I would like the website to inform me of the validations I failed to pass and have the ability to fill out the fields again with valid information. The modal should also not close until all validation errors have been resolved or if I decide to exit out of the form.
+
+
+
+<br>
+
+
+## Feature: Update A Product
+- As a logged in user, I would like to be able to update an existing product by clicking on the "Edit" option. I should see the "Edit" option after clicking on the tile of the product to be edited, followed by clicking on the vertical ellipsis icon button:
+
+### When I'm on the Create A Product modal:
+- I would like to be able to enter information of the product I would like to track in my account. I should be able to see input fields to provide product information regarding its brand name, name, type, description, key ingredients, website link, and preview image.
+- As I am entering data into the create a product form, I should see the "Create" button enabled once all pertinent fields are filled out and notice that supplying information on the product's key ingredients and website link are optional.
+- If I click on the "Create" button and do not see any validation error messages, I should see my product created and added to the products page.
+
+### When I enter invalid data on the create a product form:
+- When I enter invalid data on the create a product form, I would like the website to inform me of the validations I failed to pass and have the ability to fill out the fields again with valid information. The modal should also not close until all validation errors have been resolved or if I decide to exit out of the form.
