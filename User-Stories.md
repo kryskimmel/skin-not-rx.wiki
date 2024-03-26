@@ -165,3 +165,44 @@ As an unregistered and unauthorized user, I want to be able to create an account
 - I should see text that names the collection to be deleted as well as a clear "Yes" and "No" button to confirm my choice to delete the selected collection.
 - If I click on the "Yes" button, the modal should close and the collection should no longer be on the collections page as it had been deleted from the database.
 - If I click on the "No" button, the modal should close and I should still be on the page I was on before opening the delete a collection modal.
+
+
+
+<br>
+
+
+## Feature: View Favorites
+- As a logged in user, I should be able to view all of my favorited products and collections on a single webpage. I should be able to access the favorites page (`/users/current/favorites`) by clicking on the *favorites* navigation item. When I am on the favorites page:
+
+### If I do not have any favorited products or favorited collections:
+- I should immediately see the text "You have not favorited any products yet!" and/or "You have not favorited any collections yet!".
+- Below the "Favorite Products" and "Favorite Collections" headings, I should see the text "0 items" as well as a search bar.
+
+### If I have favorited products and/or favorited collections: 
+- I should immediately see all of the favorited products and/or favorited collections on a single webpage.
+- If I have any favorited products, I will see each product contained in a tile structured in the same manner as a product tile within the products page.
+- If I have any favorited collections, I will see each collection contained in a tile structured in the same manner as a collection tile within the collections page.
+- If I click on a favorited product or favorited collection tile, I should see details about the selected product or selected collection within a modal.
+
+
+
+<br>
+
+
+## Feature: Add A Favorite
+- As a logged in user, I should be able to favorite any existing product or collection.
+
+### If I am on the products page (`/users/current/products`):
+- I should be able to click on the star icon that is contained on each product tile to add the selected product to the favorites page. When the star icon is clicked, the star should immediately be filled in with a green color.
+
+### If I am on a product's detail modal:
+- I should be able to click on the star icon that is located just above the product's detail modal to add the selected product to the favorites page. When the star icon is clicked, the star should immediately be filled in with a green color.
+
+### If I am on the collections page (`/users/current/collections`):
+- I should be able to click on the star icon that is contained on each collection tile to add the selected collection to the favorites page. When the star icon is clicked, the star should immediately be filled in with a green color.
+
+### If I am on a collection's detail modal:
+- I should be able to click on the star icon that is located just above the collection's detail modal to add the selected collection to the favorites page. When the star icon is clicked, the star should immediately be filled in with a green color.
+
+
+
