@@ -206,3 +206,23 @@ As an unregistered and unauthorized user, I want to be able to create an account
 
 
 
+<br>
+
+
+## Feature: Remove A Favorite
+- As a logged in user, I should be able to unfavorite any existing product or collection.
+
+### If I am on the products page (`/users/current/products`):
+- I should be able to click on the star icon that is contained on each product tile to remove the selected product from the favorites page. When the star icon is clicked, the star should immediately change from having a filled-in green color to being unfilled.
+
+### If I am on a product's detail modal:
+- I should be able to click on the star icon that is located just above the product's detail modal to remove the selected product from the favorites page. When the star icon is clicked, the star should immediately change from having a filled-in green color to being unfilled.
+
+### If I am on the collections page (`/users/current/collections`):
+- I should be able to click on the star icon that is contained on each collection tile to add the selected collection to the favorites page. When the star icon is clicked, the star should immediately be filled in with a green color.
+
+### If I am on a collection's detail modal:
+- I should be able to click on the star icon that is located just above the collection's detail modal to add the selected collection to the favorites page. When the star icon is clicked, the star should immediately be filled in with a green color.
+
+
+
