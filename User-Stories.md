@@ -135,3 +135,33 @@ As an unregistered and unauthorized user, I want to be able to create an account
 
 ### When I enter invalid data on the create a collection form:
 - When I enter invalid data on the create a collection form, I would like the website to inform me of the validations I failed to pass and have the ability to fill out the fields again with valid information. The modal should also not close until all validation errors have been resolved or if I decide to exit out of the form.
+
+
+
+<br>
+
+
+## Feature: Update A Collection
+- As a logged in user, I would like to be able to update an existing collection via an update a collection form by clicking on the "Edit" option. I should see the "Edit" option after clicking on the tile of the collection to be edited, followed by clicking on the vertical ellipsis icon button.
+
+### When I'm on the Update A Collection modal:
+- I should see an update a collection form that mimics the structure of the create a collection form.
+- I should be able to see the selected collections's current data pre-filled into the form input fields and have the ability to change any of the data on the form as desired.
+- The "Update" button should be immediately visible and enabled whether the collection's data was changed or not.
+- If I click on the "Update" button and do not see any validation error messages, the modal should close and I should see my collection updated on the collections page.
+
+### When I enter invalid data on the update a collection form:
+- When I enter invalid data on the update a collection form, I would like the website to inform me of the validations I failed to pass and have the ability to fill out the fields again with valid information. The modal should also not close until all validation errors have been resolved or if I decide to exit out of the form.
+
+
+
+<br>
+
+
+## Feature: Delete A Collection
+- As a logged in user, I would like to be able to delete an existing collection by clicking on the "Delete" option. I should see the "Delete" option after clicking on the tile of the collection to be deleted, followed by clicking on the vertical ellipsis icon button.
+
+### When I'm on the Delete A Collection modal:
+- I should see text that names the collection to be deleted as well as a clear "Yes" and "No" button to confirm my choice to delete the selected collection.
+- If I click on the "Yes" button, the modal should close and the collection should no longer be on the collections page as it had been deleted from the database.
+- If I click on the "No" button, the modal should close and I should still be on the page I was on before opening the delete a collection modal.
