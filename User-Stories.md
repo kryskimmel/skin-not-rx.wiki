@@ -229,3 +229,25 @@ As an unregistered and unauthorized user, I want to be able to create an account
 
 
 
+<br>
+
+
+## Feature: Search
+As a logged in user, I should have the ability to search for any existing product or collection in my account.
+
+### If I am on the products page (`/users/current/products`):
+- Below the "Products" heading, I should be able to see a search icon button.
+- When I click on the search icon button, a search bar should immediately appear on the screen and I should be able to type into it any product I would like to search for. To see results, I can search for a product by brand name or product name.
+- If my search input is successful, I should be able to see a list of products matching my input and clicking on a search result would display a modal detailing the selected product's information.
+
+### If I am on the collections page (`/users/current/collections`):
+- Below the "Collections" heading, I should be able to see a search icon button.
+- When I click on the search icon button, a search bar should immediately appear on the screen and I should be able to type into it any collection I would like to search for by collection name.
+- If my search input is successful, I should be able to see a list of collections matching my input and clicking on a search result would display a modal detailing the selected collection's information.
+
+### If I am on the favorites page (`/users/current/favorites`):
+- Below the "Favorite Products" and "Favorite Collections" headings, I should be able to see a search bar.
+- As I type into either search bar, I should see results appear below the search bar in the form of a product or collection tile if my search input matches at minimum the first letter of a product's brand name, a product's name, or a collection's name.
+- If my search input is successful, clicking on a result should display a modal detailing either the selected product or selected collection's information.
+- If my search input is unsuccessful, I should not see any results appear below the search bar.
+- If I remove my input from the search bar, I should see all of the favorited products and/or favorited collections within their respective sections.
