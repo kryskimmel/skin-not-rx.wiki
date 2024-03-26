@@ -1,1 +1,1 @@
-Welcome to the skin-not-rx wiki!
+Welcome to the Skin-not-Rx wiki!
