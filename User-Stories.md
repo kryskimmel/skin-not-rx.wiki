@@ -219,10 +219,13 @@ As an unregistered and unauthorized user, I want to be able to create an account
 - I should be able to click on the star icon that is located just above the product's detail modal to remove the selected product from the favorites page. When the star icon is clicked, the star should immediately change from having a filled-in green color to being unfilled.
 
 ### If I am on the collections page (`/users/current/collections`):
-- I should be able to click on the star icon that is contained on each collection tile to add the selected collection to the favorites page. When the star icon is clicked, the star should immediately be filled in with a green color.
+- I should be able to click on the star icon that is contained on each collection tile to remove the selected collection from the favorites page. When the star icon is clicked, the star should immediately change from having a filled-in green color to being unfilled.
 
 ### If I am on a collection's detail modal:
-- I should be able to click on the star icon that is located just above the collection's detail modal to add the selected collection to the favorites page. When the star icon is clicked, the star should immediately be filled in with a green color.
+- I should be able to click on the star icon that is located just above the collection's detail modal to remove the selected collection from the favorites page. When the star icon is clicked, the star should immediately change from having a filled-in green color to being unfilled.
+
+### If I am on the favorites page (`/users/current/favorites`):
+- I should be able to click on the star icon that is contained on each product and collection tile to remove the selected product or selected collection from the favorites page. When the star icon is clicked, the star should immediately change from having a filled-in green color to being unfilled.
 
 
 
