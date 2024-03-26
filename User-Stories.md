@@ -71,7 +71,7 @@ As an unregistered and unauthorized user, I want to be able to create an account
 ### When I'm on the Create A Product modal:
 - I would like to be able to enter information of the product I would like to track in my account. I should be able to see input fields to provide product information regarding its brand name, name, type, description, key ingredients, website link, and preview image.
 - As I am entering data into the create a product form, I should see the "Create" button enabled once all pertinent fields are filled out and notice that supplying information on the product's key ingredients and website link are optional.
-- If I click on the "Create" button and do not see any validation error messages, I should see my product created and added to the products page.
+- If I click on the "Create" button and do not see any validation error messages, the modal should close and I should see my product created and added to the products page.
 
 ### When I enter invalid data on the create a product form:
 - When I enter invalid data on the create a product form, I would like the website to inform me of the validations I failed to pass and have the ability to fill out the fields again with valid information. The modal should also not close until all validation errors have been resolved or if I decide to exit out of the form.
@@ -82,12 +82,27 @@ As an unregistered and unauthorized user, I want to be able to create an account
 
 
 ## Feature: Update A Product
-- As a logged in user, I would like to be able to update an existing product by clicking on the "Edit" option. I should see the "Edit" option after clicking on the tile of the product to be edited, followed by clicking on the vertical ellipsis icon button:
+- As a logged in user, I would like to be able to update an existing product via an update a product form by clicking on the "Edit" option. I should see the "Edit" option after clicking on the tile of the product to be edited, followed by clicking on the vertical ellipsis icon button.
 
-### When I'm on the Create A Product modal:
-- I would like to be able to enter information of the product I would like to track in my account. I should be able to see input fields to provide product information regarding its brand name, name, type, description, key ingredients, website link, and preview image.
-- As I am entering data into the create a product form, I should see the "Create" button enabled once all pertinent fields are filled out and notice that supplying information on the product's key ingredients and website link are optional.
-- If I click on the "Create" button and do not see any validation error messages, I should see my product created and added to the products page.
+### When I'm on the Update A Product modal:
+- I should see an update a product form that mimics the structure of the create a product form.
+- I should be able to see the selected product's current data pre-filled into the form input fields and have the ability to change any of the data on the form as desired.
+- The "Update" button should be immediately visible and enabled whether product data was changed or not.
+- If I click on the "Update" button and do not see any validation error messages, the modal should close and I should see my product updated on the products page.
 
-### When I enter invalid data on the create a product form:
-- When I enter invalid data on the create a product form, I would like the website to inform me of the validations I failed to pass and have the ability to fill out the fields again with valid information. The modal should also not close until all validation errors have been resolved or if I decide to exit out of the form.
+### When I enter invalid data on the update a product form:
+- When I enter invalid data on the update a product form, I would like the website to inform me of the validations I failed to pass and have the ability to fill out the fields again with valid information. The modal should also not close until all validation errors have been resolved or if I decide to exit out of the form.
+
+
+
+<br>
+
+
+## Feature: Delete A Product
+- As a logged in user, I would like to be able to delete an existing product by clicking on the "Delete" option. I should see the "Delete" option after clicking on the tile of the product to be deleted, followed by clicking on the vertical ellipsis icon button.
+
+### When I'm on the Delete A Product modal:
+- I should see text that names the product to be deleted as well as a clear "Yes" and "No" button to confirm my choice to delete the selected product.
+- If I click on the "Yes" button, the modal should close and the product should no longer be on the products page as it had been deleted from the database.
+- If I click on the "No" button, the modal should close and I should still be on the page I was on before opening the delete a product modal.
+
