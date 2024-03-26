@@ -22,5 +22,10 @@
       <td>/users/current/collections</td>
       <td align="center">x</td>
     </tr>
+    <tr>
+      <th scope="row">User favorites</th>
+      <td>/users/current/favorites</td>
+      <td align="center">x</td>
+    </tr>
   </tbody>
 </table>
